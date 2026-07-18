@@ -74,9 +74,7 @@ export function createLinter(
       parserOptions: { ...defaultEslintLanguageConfig.parserOptions },
     },
     plugins: {
-      '@typescript-eslint': {
-        rules: webLinterModule.rules,
-      },
+      '@typescript-eslint': webLinterModule.plugin,
     },
   };
 

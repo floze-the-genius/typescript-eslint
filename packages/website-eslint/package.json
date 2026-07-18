@@ -46,7 +46,8 @@
     "eslint": "catalog:",
     "esquery": "catalog:",
     "rimraf": "catalog:",
-    "tsx": "catalog:"
+    "tsx": "catalog:",
+    "vitest": "catalog:"
   },
   "nx": {
     "name": "website-eslint",

@@ -45,6 +45,8 @@ for (const [name, value] of Object.entries(rawPlugin.flatConfigs)) {
 
 exports.configs = configs;
 
+exports.plugin = rawPlugin.plugin;
+
 exports.rules = plugin.rules;
 
 exports.builtinRules = builtinRules;
